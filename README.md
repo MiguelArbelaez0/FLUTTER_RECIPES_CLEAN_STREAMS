@@ -98,6 +98,6 @@ La compilación por sí sola no verifica interacción ni conectividad en un disp
 
 **Miguel Arbeláez Vallejo**
 
-Flutter & Dart · Full-Stack · Backend · AI/Data
+Desarrollador Full Stack con enfoque en backend
 
 [GitHub](https://github.com/MiguelArbelaez0) · [LinkedIn](https://www.linkedin.com/in/miguel-arbelaez-v-57719542b/) · [Repositorio](https://github.com/MiguelArbelaez0/FLUTTER_RECIPES_CLEAN_STREAMS)
